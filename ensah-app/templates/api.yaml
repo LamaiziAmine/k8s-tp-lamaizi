@@ -33,7 +33,7 @@ spec:
             - name: tmp
               mountPath: /tmp
           ports:
-            - containerPort: 8000
+            - containerPort: 9999
           envFrom:
             - secretRef:
                 name: db-cred
@@ -50,7 +50,7 @@ spec:
           readinessProbe:
             httpGet:
               path: /api/health
-              port: 9999
+              port: 8000
             periodSeconds: 5
           livenessProbe:
             httpGet:
