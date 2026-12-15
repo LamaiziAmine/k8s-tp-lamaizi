@@ -1,0 +1,16 @@
+api:
+  image:
+    repository: ghcr.io/lamaiziamine/ensah-api
+    tag: "1.0"
+    pullPolicy: IfNotPresent
+  replicas: 1
+  resources:
+    requests:
+      cpu: 100m
+      memory: 128Mi
+    limits:
+      cpu: 500m
+      memory: 256Mi
+
+postgres:
+  storage: 1Gi
