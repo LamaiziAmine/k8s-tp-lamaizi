@@ -1,7 +1,7 @@
 api:
   image:
     repository: ghcr.io/lamaiziamine/ensah-api
-    tag: "33baca9a33d59f66d4fecfd24b6938a8e47c5864"
+    tag: "cfe58c81227b367cf8cfb0129521ac56220e6870"
     pullPolicy: IfNotPresent
   replicas: 1
   resources:
